@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thông tin đăng ký</title>
+    <style>
+        body {
+            background-color: #f0f2f5;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .form-container {
+            width: 700px;
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .form-header {
+            background-color: #8dae52;
+            color: black;
+            text-align: center;
+            padding: 20px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .form-body {
+            padding: 30px 50px;
+        }
+
+        .form-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            width: 150px;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="date"],
+        .form-group input[type="email"],
+        .form-group select {
+            flex: 1;
+            border: none;
+            border-bottom: 1px solid #333;
+            padding: 5px;
+            outline: none;
+        }
+
+        .input-file {
+            border: none;
+            border-bottom: 1px solid #333;
+            flex: 1;
+        }
+
+        .radio-group, .checkbox-group {
+            flex: 1;
+            display: flex;
+            gap: 20px;
+        }
+
+        .textarea-group {
+            display: block;
+            margin-top: 10px;
+        }
+
+        textarea {
+            width: 100%;
+            height: 100px;
+            margin-top: 5px;
+            border: 1px solid #333;
+            resize: none;
+            outline: none;
+        }
+
+        .btn-group {
+            text-align: center;
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 8px 25px;
+            border-radius: 5px;
+            border: 1px solid #333;
+            cursor: pointer;
+            font-weight: bold;
+            background-color: #8dae52;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <div class="form-header">Thông tin đăng ký</div>
+    
+    <div class="form-body">
+        <form>
+            <div class="form-group">
+                <label>Họ tên:</label>
+                <input type="text" placeholder="Nhập họ tên">
+            </div>
+
+            <div class="form-group">
+                <label>Ngày sinh:</label>
+                <input type="date">
+            </div>
+
+            <div class="form-group">
+                <label>Giới tính:</label>
+                <div class="radio-group">
+                    <label style="width:auto"><input type="radio" name="gender"> Nam</label>
+                    <label style="width:auto"><input type="radio" name="gender"> Nữ</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Địa chỉ:</label>
+                <input type="text" placeholder="Nhập địa chỉ">
+            </div>
+
+            <div class="form-group">
+                <label>MSSV:</label>
+                <input type="text" placeholder="Nhập mã số sinh viên">
+            </div>
+
+            <div class="form-group">
+                <label>Lớp:</label>
+                <select>
+                    <option>DA25TTC</option>
+                    <option>DA24TTC</option>
+                    <option>DA23TTC</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Số điện thoại:</label>
+                <input type="text" placeholder="Nhập số điện thoại">
+            </div>
+
+            <div class="form-group">
+                <label>Email:</label>
+                <input type="email" placeholder="Nhập email">
+            </div>
+
+            <div class="form-group">
+                <label>Ảnh đại diện:</label>
+                <input type="file" class="input-file">
+            </div>
+
+            <div class="form-group">
+                <label>Sở trường:</label>
+                <div class="checkbox-group">
+                    <label style="width:auto"><input type="checkbox"> Thiết kế web</label>
+                    <label style="width:auto"><input type="checkbox"> Lập trình web</label>
+                    <label style="width:auto"><input type="checkbox"> Thành thạo tiếng Trung</label>
+                </div>
+            </div>
+
+            <div class="textarea-group">
+                <label>Mô tả sơ lược:</label>
+                <textarea></textarea>
+            </div>
+
+            <div class="btn-group">
+                <button type="button" class="btn">Hủy bỏ</button>
+                <button type="submit" class="btn">Đăng ký</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
